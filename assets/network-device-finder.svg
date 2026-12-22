@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Network Device Finder">
+  <rect width="256" height="256" rx="56" fill="#854D0E"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 112V80M108 144L68 172M148 144L188 172"/>
+    <circle cx="128" cy="128" r="22" fill="#FFFFFF"/>
+    <circle cx="128" cy="62" r="18"/>
+    <circle cx="56" cy="180" r="18"/>
+    <circle cx="200" cy="180" r="18"/>
+  </g>
+</svg>
